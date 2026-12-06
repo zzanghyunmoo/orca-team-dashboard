@@ -1,0 +1,24 @@
+{
+  "manifestVersion": 2,
+  "id": "team-dashboard",
+  "name": "Team Dashboard",
+  "version": "0.1.0",
+  "description": "Every bot group in one view: the work in progress in each, the latest report on it, and each group's discussion and mail.",
+  "engines": {
+    "orca": ">=1.4.247"
+  },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.ts",
+  "contributes": {
+    "panels": [
+      {
+        "id": "team-dashboard",
+        "title": "Team Dashboard",
+        "icon": "bot",
+        "entry": "src/panel.tsx",
+        "ui": "components"
+      }
+    ]
+  }
+}
